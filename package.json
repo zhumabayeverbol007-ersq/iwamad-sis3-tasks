@@ -1,7 +1,7 @@
 {
   "name": "iwamad-sis3-tasks",
   "version": "1.0.0",
-  "main": "index.ts",
+  "main": "expo-router/entry",
   "dependencies": {
     "expo": "~58.1.0",
     "expo-constants": "~58.0.16",
@@ -22,12 +22,12 @@
     "@types/react": "~19.3.0",
     "typescript": "~6.0.3"
   },
-  "scripts": {
-    "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web",
-    "export:web": "expo export --platform web && cp dist/index.html dist/404.html"
-  },
+"scripts": {
+  "start": "expo start",
+  "android": "expo start --android",
+  "ios": "expo start --ios",
+  "web": "expo start --web",
+"export:web": "expo export --platform web && node -e \"const fs=require('fs'); fs.copyFileSync('dist/index.html', 'dist/404.html'); if(fs.existsSync('docs')) fs.rmSync('docs',{recursive:true,force:true}); fs.renameSync('dist','docs');\""
+},
   "private": true
 }
