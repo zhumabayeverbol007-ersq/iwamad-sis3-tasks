@@ -9,7 +9,7 @@
     "newArchEnabled": true,
     "plugins": ["expo-router"],
     "experiments": {
-      "baseUrl": "/iwamad-sis3-tasks",
+      "basePath": "/iwamad-sis3-tasks",
       "typedRoutes": true
     },
     "ios": {
